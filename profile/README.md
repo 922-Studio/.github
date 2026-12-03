@@ -3,6 +3,23 @@
 Hobby dev studio from Munich: web apps, APIs, games and self-hosted infrastructure.
 Most projects are private (home lab, Samhain, Nodewar). The [portfolio](https://gregor.922-studio.com) describes them.
 
+```mermaid
+flowchart LR
+  subgraph repos["Public repositories"]
+    P["Portfolio"]
+    S["Studio"]
+    B["sweatvalley_bingo"]
+  end
+  W["workflows<br/>reusable GitHub Actions"]
+  R["Self-hosted runner"]
+  D["Docker + Traefik"]
+  V["Visitors"]
+  P -->|"CI/CD"| W
+  S -->|"CI/CD"| W
+  B -->|"CI/CD"| W
+  W --> R --> D --> V
+```
+
 ## Public repositories
 
 | Repository | What it is |
